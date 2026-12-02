@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Dark Souls III боссы: Вордт, Судья Гундир, Хранители Бездны.">
+<title>Dark Souls III</title>
+<style>
+    /* --- Сброс стилей и переменные --- */
+    :root {
+        --bg-color: #121212;
+        --text-main: #e0e0e0;
+        --text-muted: #a0a0a0;
+        --accent: #d4af37; /* Золотой DS */
+        --accent-hover: #f5c542;
+        --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        font-family: var(--font-main);
+        line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; transition: 0.3s; }
+    img { max-width: 100%; display: block; border-radius: 8px; margin-bottom: 20px; }
+
+    /* --- Утилиты --- */
+    .wrap {
+        max-width: 800px; /* Узкая колонка для удобного чтения текста */
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .label {
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        color: var(--accent);
+        margin-bottom: 10px;
+        font-weight: bold;
+        display: block;
+    }
+
+    h1, h2, h3 { color: #fff; margin-bottom: 15px; }
+    h1 { font-size: 2.5rem; text-align: center; margin-bottom: 40px; }
+    h2 { font-size: 2rem; border-bottom: 1px solid #333; padding-bottom: 10px; margin-top: 60px; margin-bottom: 20px; }
+
+    p { margin-bottom: 20px; font-size: 1.1rem; }
+
+    /* --- Hero Секция --- */
+    .hero {
+        padding: 80px 0 40px;
+        text-align: center;
+        background: radial-gradient(circle at center, #2a2a2a 0%, #121212 70%);
+    }
+
+    /* --- Кнопки --- */
+    .button {
+        display: inline-block;
+        background-color: var(--accent);
+        color: #000;
+        padding: 10px 20px;
+        border-radius: 4px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+    .button:hover { background-color: var(--accent-hover); }
+
+    /* --- Footer --- */
+    footer {
+        border-top: 1px solid #333;
+        padding: 40px 0;
+        margin-top: 80px;
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+    }
+</style>
+</head>
+<body id="top">
+
+<!--
+    БЛОК 1: HERO (Заголовок страницы)
+-->
+<header class="hero">
+    <div class="wrap">
+        <p class="label">Dark Souls III</p>
+        <h1>Боссы в DS3</h1>
+        <p style="color: var(--text-muted);">Последовательное описание ключевых противников, их механик и слабостей.</p>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <!--
+        БЛОК 2: БОСС 1 (Вордт)
+        !!! ВАЖНО: ЗАМЕНИТЬ src В ТЕГЕ IMG НИЖЕ НА ПУТЬ К ВАШЕМУ ФАЙЛУ !!!
+    -->
+    <section id="vordt">
+        <p class="label">Босс №1</p>
+        <h2>Вордт из Холодной долины</h2>
+
+        <!-- Изображение босса -->
+        <img src="/home/user/Документы/FetisovArtem/dog.webp" alt="Вордт из Холодной долины">
+
+        <p>Вордт — это огромный волк, покрытый ледяной броней, который охраняет вход в Замок Лофрика. Это первый серьезный тест на реакцию игрока. Босс обладает двумя основными фазами поведения. В первой фазе он использует быстрые рывки и удары головой. Во второй фазе, когда его здоровье падает ниже 50%, он начинает выдыхать морозную ауру, которая замедляет движения игрока и наносит постоянный урон.</p>
+
+        <p>Слабостью Вордта является огонь. Использование огненных бомб или зачарованного оружия значительно ускоряет бой. Также важно целиться в задние лапы, когда он делает выпады, чтобы наносить максимальный урон и сбивать его с ног. Щит с высоким сопротивлением физическому урону поможет блокировать большинство его атак, но будьте осторожны с выносливостью.</p>
+
+    </section>
+
+    <!--
+        БЛОК 3: БОСС 2 (Судья Гундир)
+        !!! ВАЖНО: ЗАМЕНИТЬ src В ТЕГЕ IMG НИЖЕ НА ПУТЬ К ВАШЕМУ ФАЙЛУ !!!
+    -->
+    <section id="gundyr">
+        <p class="label">Босс №2</p>
+        <h2>Судья Гундир</h2>
+
+        <!-- Изображение босса -->
+        <img src="/home/user/Документы/FetisovArtem/jujment.webp" alt="Судья Гундир">
+
+        <p>Судья Гундир встречает игрока сразу после выхода из обучения. Это гуманоидный босс, вооруженный алебардой, который переходит во вторую фазу, превращаясь в чудовище с копьем тьмы, торчащим из груди. Первая фаза требует изучения комбо-атак алебардой: обычно это серия из двух или трех ударов, заканчивающаяся мощным замахом. Вторая фаза более агрессивна и включает магические атаки черной магией.</p>
+
+        <p>Ключ к победе над Гундиром — терпение. Не пытайтесь атаковать его во время его комбо-ударов. Ждите окончания анимации его замахов, делайте один-два удара и откатывайтесь назад. Если вы играете магом, держите дистанцию, так как его ближние атаки имеют большой радиус поражения. Награда за победу — Душа Судьи Гундира и возможность попасть в Крепость Высокой Стены.</p>
+
+    </section>
+
+    <!--
+        БЛОК 4: БОСС 3 (Хранители Бездны)
+        !!! ВАЖНО: ЗАМЕНИТЬ src В ТЕГЕ IMG НИЖЕ НА ПУТЬ К ВАШЕМУ ФАЙЛУ !!!
+    -->
+    <section id="abyss">
+        <p class="label">Босс №3</p>
+        <h2>Хранители Бездны</h2>
+
+        <!-- Изображение босса -->
+        <img src="/home/user/Документы/FetisovArtem/slaves.webp" alt="Хранители Бездны">
+
+        <p>Хранители Бездны — это трое рыцарей Левиафана, которые появляются в локации Крепость Фаррона. Механика этого боя уникальна: все три босса связаны общим здоровьем. Если убить одного, он воскреснет через несколько секунд, если остальные двое живы. Чтобы победить их, нужно нанести каждому из троих примерно по 30-40% урона, чтобы они все упали на колени одновременно. Только тогда их можно добить окончательно.</p>
+
+        <p>Рекомендуется использовать оружие с широким размахом или заклинания массового поражения, чтобы наносить урон всем троим сразу. Будьте осторожны с их комбинированными атаками: пока один отвлекает вас, другой может ударить со спины. Призыв NPC-помощников здесь очень полезен, так как они могут распределить агро между собой. Награда — Душа Хранителей Бездны и доступ к следующему региону.</p>
+
+    </section>
+
+</main>
+
+<!--
+    БЛОК 5: FOOTER (Подвал)
+-->
+<footer id="contacts">
+    <div class="wrap">
+        <p>&copy; 2026 Dark Souls Fan Site. Все права на игру принадлежат FromSoftware.</p>
+        <br>
+        <a href="#top" style="color: var(--accent);">Наверх ↑</a>
+    </div>
+</footer>
+
+</body>
+</html>
